@@ -1,0 +1,83 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+font-family:'Inter',sans-serif;
+background:#0f172a;
+color:#e2e8f0;
+line-height:1.7;
+}
+
+.container{
+width:90%;
+max-width:1100px;
+margin:auto;
+padding:60px 0;
+}
+
+header{
+text-align:center;
+padding:120px 20px;
+background:#111827;
+}
+
+header h1{
+font-size:3rem;
+margin-bottom:10px;
+}
+
+header p{
+font-size:1.2rem;
+color:#94a3b8;
+}
+
+.links{
+margin-top:20px;
+}
+
+.links a{
+text-decoration:none;
+color:white;
+margin:0 10px;
+padding:10px 20px;
+border:1px solid #3b82f6;
+border-radius:8px;
+}
+
+.links a:hover{
+background:#3b82f6;
+}
+
+h2{
+margin-bottom:30px;
+font-size:2rem;
+color:#60a5fa;
+}
+
+.card{
+background:#1e293b;
+padding:25px;
+margin-bottom:20px;
+border-radius:12px;
+}
+
+.skills{
+display:flex;
+flex-wrap:wrap;
+gap:12px;
+}
+
+.skills span{
+background:#1e293b;
+padding:10px 18px;
+border-radius:20px;
+}
+
+footer{
+text-align:center;
+padding:30px;
+background:#111827;
+}
